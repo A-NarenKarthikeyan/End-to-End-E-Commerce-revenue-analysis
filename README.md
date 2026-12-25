@@ -288,9 +288,9 @@ Revenue was moderately diversified.
 
 | Segment | Revenue Contribution |
 |---------|------------------:|
-| Top 1% Customers | 9% |
+| Top 1% Customers | 10% |
 | Top 5% Customers | 27% |
-| Top 10% Customers | 44% |
+| Top 10% Customers | 38% |
 
 ### Insight
 
